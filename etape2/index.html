@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang= "fr">
+    
+    <head>
+        <meta charset="utf-8">
+        <title>Etape2</title>
+        <link rel="stylesheet" href="style.css">
+        <!--mettre le script js (slide 27)-->
+        <script src="script.js" defer></script>
+    </head>
+    
+    
+    <body>
+        <div id="table_container">
+            <table border="1">
+                
+                <thead>
+                    
+                    <tr>
+                        <th class="col_number">N°</th>
+                        <th class="col_text">Nom</th>
+                        <th class="col_text">Prénom</th>
+                        <th class="col_number">Points</th>
+                        <th class="col_chkbox">Select</th>
+                    </tr>
+                    
+                </thead>
+                
+                <tbody>
+                    
+                    <tr>
+                        <td class= "col_number">1</td>
+                        <td class= "col_text">nom1</td>
+                        <td class= "col_text">prénom1</td>
+                        <td class= "col_number">5</td>
+                        <td class= "col_chkbox"><input type="checkbox"/></td>
+                    </tr>
+                    
+                    <tr>
+                        <td class= "col_number">2</td>
+                        <td class= "col_text">nom2</td>
+                        <td class= "col_text">prénom2</td>
+                        <td class= "col_number">5</td>
+                        <td class= "col_chkbox"><input type="checkbox"/></td>
+                    </tr>
+                    
+                    <tr>
+                        <td class= "col_number">3</td>
+                        <td class= "col_text">nom3</td>
+                        <td class= "col_text">prénom3</td>
+                        <td class= "col_number">5</td>
+                        <td class= "col_chkbox"><input type="checkbox"/></td>
+                    </tr>
+                    
+                </tbody>
+                
+            </table>
+            
+            <!--Ajouter un boutton qui execute la fonction doInsertRowTable au click (slide 14)-->
+            <button onclick="doInsertRowTable(99, 'nom', 'prenom', 10)">
+                Ajouter
+            </button>
+            
+            
+        </div>
+        
+    </body>
+    
+    
+</html>

@@ -1,0 +1,35 @@
+
+#table_container{
+    width: 80%;
+    margin: auto; /*mettre le tableau au milieu*/
+    font-family: Calibri; /*police d'écriture globale calibri*/
+    
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /*merger les bordures*/
+}
+
+th {
+    background-color: #0786b5;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/*aligner les colonnes*/
+.col_number, .col_chkbox{
+    text-align: center;
+    
+}
+/*aligner les noms et prénoms sur la gauche */
+td.col_text{
+    text-align: left;
+}
+
