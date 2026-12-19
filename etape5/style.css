@@ -1,0 +1,57 @@
+/*style du connteneur du formulaire*/
+#form_container{
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    padding: 10px;
+}
+.form_group{
+    display: flex;
+    font-weight: bold;
+    align-items: center;
+}
+.form_field{
+    width: 150px;
+    height: 20px;
+}
+
+#table_container{
+    width: 80%;
+    margin: auto; /*mettre le tableau au milieu*/
+    font-family: Calibri; /*police d'écriture globale calibri*/
+    
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse; /*merger les bordures*/
+}
+
+th {
+    background-color: #0786b5;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+td{
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/*aligner les colonnes*/
+.col_number, .col_chkbox{
+    text-align: center;
+    
+}
+/*aligner les noms et prénoms sur la gauche */
+td.col_text{
+    text-align: left;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eeeeee;
+    padding: 5px 10px;
+}
